@@ -1,0 +1,6 @@
+{
+  "name": "Whiteboard Mockup & 3D Canvas",
+  "description": "An interactive whiteboard with background remover, picture cropping, modular phone mockups, image library, and an interactive AI 3D generator with 3D animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
